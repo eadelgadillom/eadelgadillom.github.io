@@ -1,0 +1,4 @@
+# Visor v2 (geovisor-v2): en desarrollo, NO se publica todavia.
+# Se excluye del repositorio para no subir sus ~1.2 GB de terreno,
+# imagenes y modelos. Quitar esta linea cuando el visor v2 este listo.
+geovisor-v2/
